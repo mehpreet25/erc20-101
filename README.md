@@ -1,6 +1,6 @@
 # ERC20 101 (Foundry)
 
-Complete Foundry implementation of the **ERC20 101** workshop (`l-henri/erc20-101`), including `IExerciceSolution`, `ERC20Base`, `ExerciceSolution`, `AllInOneSolution` (`ex10_allInOne`), local `ERC20TD`/`Evaluator` test harness, unit/integration/fuzz tests, and deployment scripts.
+Complete Foundry implementation of the **ERC20 101** workshop (aligned with `Elli610/Blockchain-101` on Sepolia), including `IExerciceSolution`, `ERC20Base`, `ExerciceSolution`, `AllInOneSolution` (`ex10_allInOne`), local `ERC20TD`/`Evaluator` test harness, unit/integration/fuzz tests, and deployment scripts.
 
 ## Project Structure
 
@@ -37,12 +37,21 @@ TOKEN_NAME="MyToken" TOKEN_SYMBOL="MTK" INITIAL_SUPPLY=1000000000000000000000000
 ### Deploy `AllInOneSolution`
 
 ```shell
-EVALUATOR_ADDRESS=0x871676618E2B0db54eeD3c1398d044304B94E168 \
+EVALUATOR_ADDRESS=0x05A644d6d9BBd85861ff927245aaC13bd56e6d57 \
   forge script script/DeployERC20101.s.sol:DeployAllInOne \
   --rpc-url <rpc_url> --private-key <private_key> --broadcast
 ```
 
-## Official Sepolia TD Addresses (`l-henri/erc20-101`)
+## Official Sepolia TD Addresses (`Elli610/Blockchain-101`)
+
+- `ERC20_101`: `0xe9b502e84D3E0A6deDB58aa61612DcB543D5eB42`
+- `Evaluator`: `0x05A644d6d9BBd85861ff927245aaC13bd56e6d57`
+
+> Note: `Elli610`'s `Evaluator` also includes `ex0_setupProject()` (call once before `ex1`–`ex9` when collecting points manually on Sepolia).
+
+<details>
+<summary>Legacy <code>l-henri/erc20-101</code> Sepolia addresses</summary>
 
 - `ERC20TD`: `0x114452017Cdd009005C3b7eda7F0ef68aE2012bf`
 - `Evaluator`: `0x871676618E2B0db54eeD3c1398d044304B94E168`
+</details>
